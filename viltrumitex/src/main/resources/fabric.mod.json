@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "viltrumitex",
+  "version": "${version}",
+  "name": "Viltrumite X",
+  "description": "Omni-Man and Invincible inspired costumes with flight, super punch, ground slam and super speed.",
+  "authors": ["Merve"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.merlia.viltrumitex.ViltrumiteX"],
+    "client": ["dev.merlia.viltrumitex.ViltrumiteXClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

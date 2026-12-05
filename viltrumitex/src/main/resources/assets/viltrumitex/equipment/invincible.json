@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "viltrumitex:invincible"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "viltrumitex:invincible"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "viltrumitex:invincible"
+      }
+    ]
+  }
+}

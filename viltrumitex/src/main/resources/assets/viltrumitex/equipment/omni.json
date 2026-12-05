@@ -1,0 +1,24 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "viltrumitex:omni"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "viltrumitex:omni"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "viltrumitex:omni"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "viltrumitex:omni_cape"
+      }
+    ]
+  }
+}
