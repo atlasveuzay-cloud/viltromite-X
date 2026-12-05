@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "viltrumitex:item/invincible_boots"
+  }
+}
